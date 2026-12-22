@@ -1,6 +1,6 @@
-# Open Persona — landing page
+# Open Personas: landing page
 
-The marketing landing page for **Open Persona**: AI personas with real, typed
+The marketing landing page for **Open Personas**: AI personas with real, typed
 memory and one consistent identity across voice and text. A standalone,
 Vercel-deployable **Next.js (App Router) + TypeScript + Tailwind v4** project.
 It sells the vision; the product app is separate.
@@ -45,7 +45,7 @@ src/
   config/         launch.ts  ← the VOICE_LIVE toggle (see below)
   lib/            links.ts   ← central URL registry (placeholders + real)
   styles/
-    tokens/       colors · typography · spacing · glass · base · fonts  (the Open Persona design system)
+    tokens/       colors · typography · spacing · glass · base · fonts  (the Open Personas design system)
     landing.css · components.css
 docs/
   design-reference/   the original static prototype (design source of truth)
@@ -102,14 +102,14 @@ deploy** — leave it `false` if voice isn't live for visitors yet.
 | **Voice-demo video** | the hidden placeholder in `Voice.tsx` (`data-ph="voice demo video"`) | placeholder |
 | **Voice claim** | `VOICE_LIVE` in `src/config/launch.ts` | decide at deploy |
 | Brand (logo, favicons, OG) | `public/brand/*`, wired in `Nav.tsx` / `Footer.tsx` / `layout.tsx` | wired |
-| App / sign-up / log-in | `links.app` / `links.signup` / `links.login` → `app.openpersona.online` | wired |
-| Docs | `links.docs` → `app.openpersona.online/docs` | wired (site not live yet) |
+| App / sign-up / log-in | `links.app` / `links.signup` / `links.login` → `app.openpersonas.si` | wired |
+| Docs | `links.docs` → `app.openpersonas.si/docs` | wired (site not live yet) |
 | GitHub repo | `links.github` | wired |
 | PyPI (`persona-core`) | `links.pypi` | wired (verified on PyPI) |
 
 All URLs live in one place — [`src/lib/links.ts`](src/lib/links.ts). The only
 in-page placeholder left is the voice-demo video (`data-ph="voice demo video"`).
-The social/OG `metadataBase` in `layout.tsx` is set to `https://openpersona.online`
+The social/OG `metadataBase` in `layout.tsx` is set to `https://openpersonas.si`
 — update it if the landing deploys to a different domain.
 *(Optional: the page uses faux in-brand panels instead of product screenshots by
 design — swap in real captures if you prefer.)*
@@ -125,6 +125,6 @@ Security headers are set in [`next.config.ts`](next.config.ts).
 
 ## License
 
-The Open Persona product's source-available core is **PolyForm Noncommercial
-1.0.0**. This landing page is part of the Open Persona project; apply the
+The Open Personas product's source-available core is **PolyForm Noncommercial
+1.0.0**. This landing page is part of the Open Personas project; apply the
 project's licensing.

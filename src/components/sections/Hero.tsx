@@ -21,9 +21,9 @@ export function Hero() {
         </h1>
         <p className="lede hero__lede">
           Most chatbots forget. Keep talking and they drift. The name stays,
-          but the character doesn&apos;t. Open Persona personas have real memory
-          and one consistent identity, whether you type to them or talk out
-          loud.
+          but the character doesn&apos;t. Open Personas gives each persona real
+          memory and one consistent identity, whether you type to it or talk
+          out loud.
         </p>
         <div className="hero__cta">
           <a className="btn btn--primary" href={links.signup}>

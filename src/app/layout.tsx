@@ -32,18 +32,18 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
-const TITLE = "Open Persona: AI personas that remember";
+const TITLE = "Open Personas: AI personas that remember";
 const DESCRIPTION =
   "Build and run AI personas with real memory and one consistent identity across voice and text. Source-available core, hosted API, real-time voice" +
   (VOICE_LIVE ? "." : " coming soon.");
 
 export const metadata: Metadata = {
-  // Marketing root (the app lives at app.openpersona.online). Used to resolve
+  // Marketing root (the app lives at app.openpersonas.si). Used to resolve
   // the relative OG/icon URLs to absolute — update if the landing deploys elsewhere.
-  metadataBase: new URL("https://openpersona.online"),
+  metadataBase: new URL("https://openpersonas.si"),
   title: TITLE,
   description: DESCRIPTION,
-  applicationName: "Open Persona",
+  applicationName: "Open Personas",
   icons: {
     icon: [
       { url: "/brand/favicon-16.png", sizes: "16x16", type: "image/png" },
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    siteName: "Open Persona",
+    siteName: "Open Personas",
     title: TITLE,
     description: DESCRIPTION,
     url: "/",
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
         url: "/brand/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Open Persona",
+        alt: "Open Personas",
       },
     ],
   },

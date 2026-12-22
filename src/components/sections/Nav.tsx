@@ -9,8 +9,8 @@ export function Nav() {
       <a className="brand" href={anchors.top}>
         <Image
           src="/brand/logo-lockup-horizontal-dark.svg"
-          alt="Open Persona"
-          width={132}
+          alt="Open Personas"
+          width={139}
           height={37}
           priority
           unoptimized
