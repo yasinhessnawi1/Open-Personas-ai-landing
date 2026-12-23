@@ -22,7 +22,7 @@ export function Problem() {
             <p className="lede">
               An ordinary chatbot rebuilds who it is from scratch every message.
               Keep talking and the character erodes: facts contradict, the voice
-              wanders, the rules slip. Open Persona holds the line.
+              wanders, the rules slip. Open Personas holds the line.
             </p>
           </div>
           <div className="problem__grid">
@@ -57,7 +57,7 @@ export function Problem() {
               </div>
             </div>
             <div className="panel panel--persona reveal">
-              <p className="panel__tag">Open Persona · turn 14</p>
+              <p className="panel__tag">Open Personas · turn 14</p>
               <h3 style={{ margin: "0.5rem 0 1rem" }}>Typed memory, intact</h3>
               <div>
                 <div className="memrow">
